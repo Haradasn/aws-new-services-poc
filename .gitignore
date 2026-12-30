@@ -1,0 +1,6 @@
+state*.json
+build/
+.venv/
+__pycache__/
+.pytest_cache/
+log.txt

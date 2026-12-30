@@ -1,0 +1,410 @@
+{
+  "complete": false,
+  "region": "ap-northeast-1",
+  "memory_mb": 2048,
+  "build_seconds": 160,
+  "first_request_after_suspend_s": {
+    "0": {
+      "n": 9,
+      "min": 0.57,
+      "median": 0.585,
+      "max": 1.586
+    },
+    "512": {
+      "n": 10,
+      "min": 0.57,
+      "median": 0.582,
+      "max": 1.588
+    },
+    "1024": {
+      "n": 10,
+      "min": 0.574,
+      "median": 0.585,
+      "max": 1.581
+    }
+  },
+  "recovered_after_failure_s": {
+    "0": {
+      "n": 1,
+      "min": 6.79,
+      "median": 6.79,
+      "max": 6.79
+    },
+    "512": {
+      "n": 0
+    },
+    "1024": {
+      "n": 0
+    }
+  },
+  "failed_tries": {
+    "0": 2,
+    "512": 0,
+    "1024": 0
+  },
+  "suspend_s": {
+    "0": {
+      "n": 10,
+      "min": 0.422,
+      "median": 0.432,
+      "max": 0.597
+    },
+    "512": {
+      "n": 10,
+      "min": 0.418,
+      "median": 0.442,
+      "max": 0.722
+    },
+    "1024": {
+      "n": 10,
+      "min": 0.347,
+      "median": 0.44,
+      "max": 0.468
+    }
+  },
+  "warm_s": {
+    "n": 30,
+    "min": 0.039,
+    "median": 0.043,
+    "max": 0.121
+  },
+  "fresh_run_to_first_response_s": {
+    "n": 4,
+    "min": 1.595,
+    "median": 1.682,
+    "max": 1.834
+  },
+  "fresh": [
+    {
+      "s": 1.650978334248066,
+      "failures": 0
+    },
+    {
+      "s": 1.713030917569995,
+      "failures": 0
+    },
+    {
+      "s": 1.5948289167135954,
+      "failures": 0
+    },
+    {
+      "s": 1.8344832500442863,
+      "failures": 0
+    }
+  ],
+  "rows": [
+    {
+      "mb": 0,
+      "cycle": 1,
+      "suspend_s": 0.5970431249588728,
+      "failures": 2,
+      "first_s": null,
+      "recovered_s": 6.789913999848068,
+      "warm_s": 0.0390737084671855
+    },
+    {
+      "mb": 0,
+      "cycle": 2,
+      "suspend_s": 0.4325797911733389,
+      "failures": 0,
+      "first_s": 0.5800854163244367,
+      "recovered_s": null,
+      "warm_s": 0.041909500025212765
+    },
+    {
+      "mb": 0,
+      "cycle": 3,
+      "suspend_s": 0.42592750024050474,
+      "failures": 0,
+      "first_s": 0.5905385408550501,
+      "recovered_s": null,
+      "warm_s": 0.04227608349174261
+    },
+    {
+      "mb": 0,
+      "cycle": 4,
+      "suspend_s": 0.4430518336594105,
+      "failures": 0,
+      "first_s": 0.5909192496910691,
+      "recovered_s": null,
+      "warm_s": 0.04078479204326868
+    },
+    {
+      "mb": 0,
+      "cycle": 5,
+      "suspend_s": 0.42455329187214375,
+      "failures": 0,
+      "first_s": 0.5867777913808823,
+      "recovered_s": null,
+      "warm_s": 0.04447716660797596
+    },
+    {
+      "mb": 0,
+      "cycle": 6,
+      "suspend_s": 0.43578995764255524,
+      "failures": 0,
+      "first_s": 0.5850092498585582,
+      "recovered_s": null,
+      "warm_s": 0.044214083813130856
+    },
+    {
+      "mb": 0,
+      "cycle": 7,
+      "suspend_s": 0.4311877088621259,
+      "failures": 0,
+      "first_s": 0.5785726252943277,
+      "recovered_s": null,
+      "warm_s": 0.03987837489694357
+    },
+    {
+      "mb": 0,
+      "cycle": 8,
+      "suspend_s": 0.43655816745013,
+      "failures": 0,
+      "first_s": 0.5703611243516207,
+      "recovered_s": null,
+      "warm_s": 0.04522387497127056
+    },
+    {
+      "mb": 0,
+      "cycle": 9,
+      "suspend_s": 0.4304403346031904,
+      "failures": 0,
+      "first_s": 0.5786028327420354,
+      "recovered_s": null,
+      "warm_s": 0.04072737507522106
+    },
+    {
+      "mb": 0,
+      "cycle": 10,
+      "suspend_s": 0.42230150010436773,
+      "failures": 0,
+      "first_s": 1.5855895420536399,
+      "recovered_s": null,
+      "warm_s": 0.03994737472385168,
+      "state_kept": true
+    },
+    {
+      "mb": 512,
+      "cycle": 1,
+      "suspend_s": 0.7224512500688434,
+      "failures": 0,
+      "first_s": 0.5942735839635134,
+      "recovered_s": null,
+      "warm_s": 0.04086816590279341
+    },
+    {
+      "mb": 512,
+      "cycle": 2,
+      "suspend_s": 0.41846745926886797,
+      "failures": 0,
+      "first_s": 0.5820958334952593,
+      "recovered_s": null,
+      "warm_s": 0.044087291695177555
+    },
+    {
+      "mb": 512,
+      "cycle": 3,
+      "suspend_s": 0.4379435833543539,
+      "failures": 0,
+      "first_s": 0.5695427907630801,
+      "recovered_s": null,
+      "warm_s": 0.049793791957199574
+    },
+    {
+      "mb": 512,
+      "cycle": 4,
+      "suspend_s": 0.4416770413517952,
+      "failures": 0,
+      "first_s": 0.5784397916868329,
+      "recovered_s": null,
+      "warm_s": 0.040752582252025604
+    },
+    {
+      "mb": 512,
+      "cycle": 5,
+      "suspend_s": 0.4261125000193715,
+      "failures": 0,
+      "first_s": 0.5814637914299965,
+      "recovered_s": null,
+      "warm_s": 0.04397812485694885
+    },
+    {
+      "mb": 512,
+      "cycle": 6,
+      "suspend_s": 0.45237679220736027,
+      "failures": 0,
+      "first_s": 0.5766422087326646,
+      "recovered_s": null,
+      "warm_s": 0.04764800053089857
+    },
+    {
+      "mb": 512,
+      "cycle": 7,
+      "suspend_s": 0.44304837565869093,
+      "failures": 0,
+      "first_s": 1.5878832079470158,
+      "recovered_s": null,
+      "warm_s": 0.04031695798039436
+    },
+    {
+      "mb": 512,
+      "cycle": 8,
+      "suspend_s": 0.44840679224580526,
+      "failures": 0,
+      "first_s": 0.5781463328748941,
+      "recovered_s": null,
+      "warm_s": 0.04238658398389816
+    },
+    {
+      "mb": 512,
+      "cycle": 9,
+      "suspend_s": 0.43997541535645723,
+      "failures": 0,
+      "first_s": 0.5863308338448405,
+      "recovered_s": null,
+      "warm_s": 0.07964333333075047
+    },
+    {
+      "mb": 512,
+      "cycle": 10,
+      "suspend_s": 0.45191129110753536,
+      "failures": 0,
+      "first_s": 0.5949349170550704,
+      "recovered_s": null,
+      "warm_s": 0.04490708280354738,
+      "state_kept": true
+    },
+    {
+      "mb": 1024,
+      "cycle": 1,
+      "suspend_s": 0.46204587537795305,
+      "failures": 0,
+      "first_s": 0.5816114582121372,
+      "recovered_s": null,
+      "warm_s": 0.04308274947106838
+    },
+    {
+      "mb": 1024,
+      "cycle": 2,
+      "suspend_s": 0.44437599927186966,
+      "failures": 0,
+      "first_s": 1.5814902503043413,
+      "recovered_s": null,
+      "warm_s": 0.04214066732674837
+    },
+    {
+      "mb": 1024,
+      "cycle": 3,
+      "suspend_s": 0.43575779255479574,
+      "failures": 0,
+      "first_s": 0.6547515830025077,
+      "recovered_s": null,
+      "warm_s": 0.12056341674178839
+    },
+    {
+      "mb": 1024,
+      "cycle": 4,
+      "suspend_s": 0.40432437509298325,
+      "failures": 0,
+      "first_s": 0.6601871252059937,
+      "recovered_s": null,
+      "warm_s": 0.04629350081086159
+    },
+    {
+      "mb": 1024,
+      "cycle": 5,
+      "suspend_s": 0.3487001247704029,
+      "failures": 0,
+      "first_s": 0.5738307079300284,
+      "recovered_s": null,
+      "warm_s": 0.047462042421102524
+    },
+    {
+      "mb": 1024,
+      "cycle": 6,
+      "suspend_s": 0.3466519173234701,
+      "failures": 0,
+      "first_s": 0.5791802080348134,
+      "recovered_s": null,
+      "warm_s": 0.047392332926392555
+    },
+    {
+      "mb": 1024,
+      "cycle": 7,
+      "suspend_s": 0.45944295823574066,
+      "failures": 0,
+      "first_s": 1.5784167079254985,
+      "recovered_s": null,
+      "warm_s": 0.04331816639751196
+    },
+    {
+      "mb": 1024,
+      "cycle": 8,
+      "suspend_s": 0.4513634582981467,
+      "failures": 0,
+      "first_s": 0.5883068330585957,
+      "recovered_s": null,
+      "warm_s": 0.04561495780944824
+    },
+    {
+      "mb": 1024,
+      "cycle": 9,
+      "suspend_s": 0.4293218329548836,
+      "failures": 0,
+      "first_s": 0.5808387920260429,
+      "recovered_s": null,
+      "warm_s": 0.04136920906603336
+    },
+    {
+      "mb": 1024,
+      "cycle": 10,
+      "suspend_s": 0.4677907908335328,
+      "failures": 0,
+      "first_s": 0.5766487503424287,
+      "recovered_s": null,
+      "warm_s": 0.043075417168438435,
+      "state_kept": true
+    }
+  ],
+  "errors": [
+    {
+      "when": "再開 0MB #1",
+      "path": "/ping",
+      "try": 1,
+      "after_s": 0.042,
+      "error": "<HTTPError 502: 'Bad Gateway'>",
+      "status": 502,
+      "headers": {
+        "Content-Length": "0",
+        "Cache-Control": "private, no-store",
+        "x-amzn-requestid": "<REQUEST_ID>",
+        "x-aws-proxy-error": "MICROVM_CONNECT_FAILED",
+        "Date": "Wed, 30 Dec 2026 12:11:55 GMT",
+        "Connection": "close"
+      },
+      "body": "",
+      "vm_state": "SUSPENDED",
+      "vm_state_reason": ""
+    },
+    {
+      "when": "再開 0MB #1",
+      "path": "/ping",
+      "try": 2,
+      "after_s": 0.041,
+      "error": "<HTTPError 502: 'Bad Gateway'>",
+      "status": 502,
+      "headers": {
+        "Content-Length": "0",
+        "Cache-Control": "private, no-store",
+        "x-amzn-requestid": "<REQUEST_ID>",
+        "x-aws-proxy-error": "MICROVM_CONNECT_FAILED",
+        "Date": "Wed, 30 Dec 2026 12:11:58 GMT",
+        "Connection": "close"
+      },
+      "body": "",
+      "vm_state": "SUSPENDED",
+      "vm_state_reason": ""
+    }
+  ]
+}

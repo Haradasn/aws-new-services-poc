@@ -1,0 +1,482 @@
+{
+  "complete": true,
+  "region": "ap-northeast-1",
+  "memory_mb": 2048,
+  "build_seconds": 163,
+  "launches": 10,
+  "launch_failed": 0,
+  "fresh_run_to_first_response_s": {
+    "n": 10,
+    "min": 1.444,
+    "median": 1.589,
+    "max": 1.941
+  },
+  "first_resume_ok_at_once_s": {
+    "n": 0
+  },
+  "first_resume_needed_retry": 10,
+  "vms": [
+    {
+      "n": 1,
+      "ready_s": 1.940918625332415,
+      "ready_failures": 0,
+      "suspend_s": 0.43227495811879635,
+      "resume_s": 6.790412624366581,
+      "resume_failures": 2
+    },
+    {
+      "n": 2,
+      "ready_s": 1.5580411665141582,
+      "ready_failures": 0,
+      "suspend_s": 0.42162354197353125,
+      "resume_s": 6.775077874772251,
+      "resume_failures": 2
+    },
+    {
+      "n": 3,
+      "ready_s": 1.531923333182931,
+      "ready_failures": 0,
+      "suspend_s": 0.42577279079705477,
+      "resume_s": 6.7852687910199165,
+      "resume_failures": 2
+    },
+    {
+      "n": 4,
+      "ready_s": 1.6722322506830096,
+      "ready_failures": 0,
+      "suspend_s": 0.4490862498059869,
+      "resume_s": 6.7932575000450015,
+      "resume_failures": 2
+    },
+    {
+      "n": 5,
+      "ready_s": 1.4443474169820547,
+      "ready_failures": 0,
+      "suspend_s": 0.4323412086814642,
+      "resume_s": 6.800125375390053,
+      "resume_failures": 2
+    },
+    {
+      "n": 6,
+      "ready_s": 1.573328916914761,
+      "ready_failures": 0,
+      "suspend_s": 0.4418227905407548,
+      "resume_s": 6.773568708449602,
+      "resume_failures": 2
+    },
+    {
+      "n": 7,
+      "ready_s": 1.6467025000602007,
+      "ready_failures": 0,
+      "suspend_s": 0.42628712486475706,
+      "resume_s": 6.795893958769739,
+      "resume_failures": 2
+    },
+    {
+      "n": 8,
+      "ready_s": 1.4828554168343544,
+      "ready_failures": 0,
+      "suspend_s": 0.43086795788258314,
+      "resume_s": 6.79430166631937,
+      "resume_failures": 2
+    },
+    {
+      "n": 9,
+      "ready_s": 1.8067372916266322,
+      "ready_failures": 0,
+      "suspend_s": 0.437287125736475,
+      "resume_s": 6.797796749509871,
+      "resume_failures": 2
+    },
+    {
+      "n": 10,
+      "ready_s": 1.6041893335059285,
+      "ready_failures": 0,
+      "suspend_s": 0.47420545760542154,
+      "resume_s": 6.7846237905323505,
+      "resume_failures": 2
+    }
+  ],
+  "errors": [
+    {
+      "when": "1台目の最初の再開",
+      "path": "/ping",
+      "try": 1,
+      "after_s": 0.052,
+      "error": "<HTTPError 502: 'Bad Gateway'>",
+      "status": 502,
+      "headers": {
+        "Content-Length": "0",
+        "Cache-Control": "private, no-store",
+        "x-amzn-requestid": "<REQUEST_ID>",
+        "x-aws-proxy-error": "MICROVM_CONNECT_FAILED",
+        "Date": "Wed, 30 Dec 2026 12:35:44 GMT",
+        "Connection": "close"
+      },
+      "body": "",
+      "vm_state": "SUSPENDED",
+      "vm_state_reason": ""
+    },
+    {
+      "when": "1台目の最初の再開",
+      "path": "/ping",
+      "try": 2,
+      "after_s": 0.042,
+      "error": "<HTTPError 502: 'Bad Gateway'>",
+      "status": 502,
+      "headers": {
+        "Content-Length": "0",
+        "Cache-Control": "private, no-store",
+        "x-amzn-requestid": "<REQUEST_ID>",
+        "x-aws-proxy-error": "MICROVM_CONNECT_FAILED",
+        "Date": "Wed, 30 Dec 2026 12:35:47 GMT",
+        "Connection": "close"
+      },
+      "body": "",
+      "vm_state": "SUSPENDED",
+      "vm_state_reason": ""
+    },
+    {
+      "when": "2台目の最初の再開",
+      "path": "/ping",
+      "try": 1,
+      "after_s": 0.033,
+      "error": "<HTTPError 502: 'Bad Gateway'>",
+      "status": 502,
+      "headers": {
+        "Content-Length": "0",
+        "Cache-Control": "private, no-store",
+        "x-amzn-requestid": "<REQUEST_ID>",
+        "x-aws-proxy-error": "MICROVM_CONNECT_FAILED",
+        "Date": "Wed, 30 Dec 2026 12:35:56 GMT",
+        "Connection": "close"
+      },
+      "body": "",
+      "vm_state": "SUSPENDED",
+      "vm_state_reason": ""
+    },
+    {
+      "when": "2台目の最初の再開",
+      "path": "/ping",
+      "try": 2,
+      "after_s": 0.043,
+      "error": "<HTTPError 502: 'Bad Gateway'>",
+      "status": 502,
+      "headers": {
+        "Content-Length": "0",
+        "Cache-Control": "private, no-store",
+        "x-amzn-requestid": "<REQUEST_ID>",
+        "x-aws-proxy-error": "MICROVM_CONNECT_FAILED",
+        "Date": "Wed, 30 Dec 2026 12:35:59 GMT",
+        "Connection": "close"
+      },
+      "body": "",
+      "vm_state": "SUSPENDED",
+      "vm_state_reason": ""
+    },
+    {
+      "when": "3台目の最初の再開",
+      "path": "/ping",
+      "try": 1,
+      "after_s": 0.04,
+      "error": "<HTTPError 502: 'Bad Gateway'>",
+      "status": 502,
+      "headers": {
+        "Content-Length": "0",
+        "Cache-Control": "private, no-store",
+        "x-amzn-requestid": "<REQUEST_ID>",
+        "x-aws-proxy-error": "MICROVM_CONNECT_FAILED",
+        "Date": "Wed, 30 Dec 2026 12:36:08 GMT",
+        "Connection": "close"
+      },
+      "body": "",
+      "vm_state": "SUSPENDED",
+      "vm_state_reason": ""
+    },
+    {
+      "when": "3台目の最初の再開",
+      "path": "/ping",
+      "try": 2,
+      "after_s": 0.047,
+      "error": "<HTTPError 502: 'Bad Gateway'>",
+      "status": 502,
+      "headers": {
+        "Content-Length": "0",
+        "Cache-Control": "private, no-store",
+        "x-amzn-requestid": "<REQUEST_ID>",
+        "x-aws-proxy-error": "MICROVM_CONNECT_FAILED",
+        "Date": "Wed, 30 Dec 2026 12:36:11 GMT",
+        "Connection": "close"
+      },
+      "body": "",
+      "vm_state": "SUSPENDED",
+      "vm_state_reason": ""
+    },
+    {
+      "when": "4台目の最初の再開",
+      "path": "/ping",
+      "try": 1,
+      "after_s": 0.042,
+      "error": "<HTTPError 502: 'Bad Gateway'>",
+      "status": 502,
+      "headers": {
+        "Content-Length": "0",
+        "Cache-Control": "private, no-store",
+        "x-amzn-requestid": "<REQUEST_ID>",
+        "x-aws-proxy-error": "MICROVM_CONNECT_FAILED",
+        "Date": "Wed, 30 Dec 2026 12:36:20 GMT",
+        "Connection": "close"
+      },
+      "body": "",
+      "vm_state": "SUSPENDED",
+      "vm_state_reason": ""
+    },
+    {
+      "when": "4台目の最初の再開",
+      "path": "/ping",
+      "try": 2,
+      "after_s": 0.041,
+      "error": "<HTTPError 502: 'Bad Gateway'>",
+      "status": 502,
+      "headers": {
+        "Content-Length": "0",
+        "Cache-Control": "private, no-store",
+        "x-amzn-requestid": "<REQUEST_ID>",
+        "x-aws-proxy-error": "MICROVM_CONNECT_FAILED",
+        "Date": "Wed, 30 Dec 2026 12:36:23 GMT",
+        "Connection": "close"
+      },
+      "body": "",
+      "vm_state": "SUSPENDED",
+      "vm_state_reason": ""
+    },
+    {
+      "when": "5台目の最初の再開",
+      "path": "/ping",
+      "try": 1,
+      "after_s": 0.041,
+      "error": "<HTTPError 502: 'Bad Gateway'>",
+      "status": 502,
+      "headers": {
+        "Content-Length": "0",
+        "Cache-Control": "private, no-store",
+        "x-amzn-requestid": "<REQUEST_ID>",
+        "x-aws-proxy-error": "MICROVM_CONNECT_FAILED",
+        "Date": "Wed, 30 Dec 2026 12:36:31 GMT",
+        "Connection": "close"
+      },
+      "body": "",
+      "vm_state": "SUSPENDED",
+      "vm_state_reason": ""
+    },
+    {
+      "when": "5台目の最初の再開",
+      "path": "/ping",
+      "try": 2,
+      "after_s": 0.048,
+      "error": "<HTTPError 502: 'Bad Gateway'>",
+      "status": 502,
+      "headers": {
+        "Content-Length": "0",
+        "Cache-Control": "private, no-store",
+        "x-amzn-requestid": "<REQUEST_ID>",
+        "x-aws-proxy-error": "MICROVM_CONNECT_FAILED",
+        "Date": "Wed, 30 Dec 2026 12:36:35 GMT",
+        "Connection": "close"
+      },
+      "body": "",
+      "vm_state": "SUSPENDED",
+      "vm_state_reason": ""
+    },
+    {
+      "when": "6台目の最初の再開",
+      "path": "/ping",
+      "try": 1,
+      "after_s": 0.038,
+      "error": "<HTTPError 502: 'Bad Gateway'>",
+      "status": 502,
+      "headers": {
+        "Content-Length": "0",
+        "Cache-Control": "private, no-store",
+        "x-amzn-requestid": "<REQUEST_ID>",
+        "x-aws-proxy-error": "MICROVM_CONNECT_FAILED",
+        "Date": "Wed, 30 Dec 2026 12:36:43 GMT",
+        "Connection": "close"
+      },
+      "body": "",
+      "vm_state": "SUSPENDED",
+      "vm_state_reason": ""
+    },
+    {
+      "when": "6台目の最初の再開",
+      "path": "/ping",
+      "try": 2,
+      "after_s": 0.042,
+      "error": "<HTTPError 502: 'Bad Gateway'>",
+      "status": 502,
+      "headers": {
+        "Content-Length": "0",
+        "Cache-Control": "private, no-store",
+        "x-amzn-requestid": "<REQUEST_ID>",
+        "x-aws-proxy-error": "MICROVM_CONNECT_FAILED",
+        "Date": "Wed, 30 Dec 2026 12:36:46 GMT",
+        "Connection": "close"
+      },
+      "body": "",
+      "vm_state": "SUSPENDED",
+      "vm_state_reason": ""
+    },
+    {
+      "when": "7台目の最初の再開",
+      "path": "/ping",
+      "try": 1,
+      "after_s": 0.047,
+      "error": "<HTTPError 502: 'Bad Gateway'>",
+      "status": 502,
+      "headers": {
+        "Content-Length": "0",
+        "Cache-Control": "private, no-store",
+        "x-amzn-requestid": "<REQUEST_ID>",
+        "x-aws-proxy-error": "MICROVM_CONNECT_FAILED",
+        "Date": "Wed, 30 Dec 2026 12:36:55 GMT",
+        "Connection": "close"
+      },
+      "body": "",
+      "vm_state": "SUSPENDED",
+      "vm_state_reason": ""
+    },
+    {
+      "when": "7台目の最初の再開",
+      "path": "/ping",
+      "try": 2,
+      "after_s": 0.044,
+      "error": "<HTTPError 502: 'Bad Gateway'>",
+      "status": 502,
+      "headers": {
+        "Content-Length": "0",
+        "Cache-Control": "private, no-store",
+        "x-amzn-requestid": "<REQUEST_ID>",
+        "x-aws-proxy-error": "MICROVM_CONNECT_FAILED",
+        "Date": "Wed, 30 Dec 2026 12:36:58 GMT",
+        "Connection": "close"
+      },
+      "body": "",
+      "vm_state": "SUSPENDED",
+      "vm_state_reason": ""
+    },
+    {
+      "when": "8台目の最初の再開",
+      "path": "/ping",
+      "try": 1,
+      "after_s": 0.043,
+      "error": "<HTTPError 502: 'Bad Gateway'>",
+      "status": 502,
+      "headers": {
+        "Content-Length": "0",
+        "Cache-Control": "private, no-store",
+        "x-amzn-requestid": "<REQUEST_ID>",
+        "x-aws-proxy-error": "MICROVM_CONNECT_FAILED",
+        "Date": "Wed, 30 Dec 2026 12:37:07 GMT",
+        "Connection": "close"
+      },
+      "body": "",
+      "vm_state": "SUSPENDED",
+      "vm_state_reason": ""
+    },
+    {
+      "when": "8台目の最初の再開",
+      "path": "/ping",
+      "try": 2,
+      "after_s": 0.044,
+      "error": "<HTTPError 502: 'Bad Gateway'>",
+      "status": 502,
+      "headers": {
+        "Content-Length": "0",
+        "Cache-Control": "private, no-store",
+        "x-amzn-requestid": "<REQUEST_ID>",
+        "x-aws-proxy-error": "MICROVM_CONNECT_FAILED",
+        "Date": "Wed, 30 Dec 2026 12:37:10 GMT",
+        "Connection": "close"
+      },
+      "body": "",
+      "vm_state": "SUSPENDED",
+      "vm_state_reason": ""
+    },
+    {
+      "when": "9台目の最初の再開",
+      "path": "/ping",
+      "try": 1,
+      "after_s": 0.042,
+      "error": "<HTTPError 502: 'Bad Gateway'>",
+      "status": 502,
+      "headers": {
+        "Content-Length": "0",
+        "Cache-Control": "private, no-store",
+        "x-amzn-requestid": "<REQUEST_ID>",
+        "x-aws-proxy-error": "MICROVM_CONNECT_FAILED",
+        "Date": "Wed, 30 Dec 2026 12:37:19 GMT",
+        "Connection": "close"
+      },
+      "body": "",
+      "vm_state": "SUSPENDED",
+      "vm_state_reason": ""
+    },
+    {
+      "when": "9台目の最初の再開",
+      "path": "/ping",
+      "try": 2,
+      "after_s": 0.045,
+      "error": "<HTTPError 502: 'Bad Gateway'>",
+      "status": 502,
+      "headers": {
+        "Content-Length": "0",
+        "Cache-Control": "private, no-store",
+        "x-amzn-requestid": "<REQUEST_ID>",
+        "x-aws-proxy-error": "MICROVM_CONNECT_FAILED",
+        "Date": "Wed, 30 Dec 2026 12:37:22 GMT",
+        "Connection": "close"
+      },
+      "body": "",
+      "vm_state": "SUSPENDED",
+      "vm_state_reason": ""
+    },
+    {
+      "when": "10台目の最初の再開",
+      "path": "/ping",
+      "try": 1,
+      "after_s": 0.048,
+      "error": "<HTTPError 502: 'Bad Gateway'>",
+      "status": 502,
+      "headers": {
+        "Content-Length": "0",
+        "Cache-Control": "private, no-store",
+        "x-amzn-requestid": "<REQUEST_ID>",
+        "x-aws-proxy-error": "MICROVM_CONNECT_FAILED",
+        "Date": "Wed, 30 Dec 2026 12:37:31 GMT",
+        "Connection": "close"
+      },
+      "body": "",
+      "vm_state": "SUSPENDED",
+      "vm_state_reason": ""
+    },
+    {
+      "when": "10台目の最初の再開",
+      "path": "/ping",
+      "try": 2,
+      "after_s": 0.041,
+      "error": "<HTTPError 502: 'Bad Gateway'>",
+      "status": 502,
+      "headers": {
+        "Content-Length": "0",
+        "Cache-Control": "private, no-store",
+        "x-amzn-requestid": "<REQUEST_ID>",
+        "x-aws-proxy-error": "MICROVM_CONNECT_FAILED",
+        "Date": "Wed, 30 Dec 2026 12:37:34 GMT",
+        "Connection": "close"
+      },
+      "body": "",
+      "vm_state": "SUSPENDED",
+      "vm_state_reason": ""
+    }
+  ]
+}
