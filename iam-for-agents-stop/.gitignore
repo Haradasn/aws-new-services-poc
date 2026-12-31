@@ -1,0 +1,5 @@
+out/
+out-why/
+usage*.json
+*.log
+cloudflared-empty.yml
