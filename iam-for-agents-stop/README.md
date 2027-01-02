@@ -86,7 +86,7 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 ## 費用
 今回エージェントが動いた時間は、1が1.68時間、2が0.74時間でした。AWSのCost Explorerでは、12月31日（UTC）のAgentCore Runtimeの費用は、合わせて約0.10ドルでした。平均すると約0.09 vCPU、約1.8GBです。
 
-- 計算には、東京のAgentCore Runtime V2（ARM）の単価を使いました（1 vCPU時間0.1276ドル、1GB時間0.0169ドル、2026年12月29日の価格表）。`plan` の金額も、`--region` を変えても東京の単価のままです。S3とログの料金は入っていません。
+- `plan` の金額は、東京のAgentCore Runtime V2（ARM）の単価で計算します（1 vCPU時間0.1276ドル、1GB時間0.0169ドル、2026年12月29日の価格表）。`--region` を変えても東京の単価のままです。S3とログの料金は入っていません。
 - エージェントが動いた時間が、1は通算4.5時間、2は通算1.8時間に届くとスクリプトが止まります。2 vCPU、8GBを使い切ったとしても、1は約1.76ドル、2は約0.70ドルです。
 - IAM for agentsの名前付けは、試用版の間は[追加料金がかかりません](https://docs.aws.amazon.com/IAM/latest/UserGuide/agent-workload-identity.html)。
 
